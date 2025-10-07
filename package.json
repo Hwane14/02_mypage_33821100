@@ -1,0 +1,11 @@
+{
+  "name": "02_mypage_33821100",
+  "version": "1.0.0",
+  "description": "My Page for the Dynamic Web Applications Module. This will be assessed in the 2nd lab next week.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Hamidou Wane",
+  "license": "ISC"
+}
