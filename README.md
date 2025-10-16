@@ -15,17 +15,20 @@ A very small node.js web application. This is a simple personal webpage built wi
 
 ## How to Install and Run Locally
 
-1. Clone the repository
+### 1. Clone the repository
 ```bash
 git clone https://github.com/Hwane14/02_mypage_33821100.git
-cd 02_mypage_33821100
+cd 02_mypage_33821100 
+```
 
-2. Install Node.js (if not already installed)
+### 2. Install Node.js (if not already installed)
 Download and install from nodejs.org
 
-3. Run the server
-In bash do: node index.js
+### 3. Run the server
+```bash
+node index.js
+```
 
-4. Open your browser
+### 4. Open your browser
 Visit: http://localhost:8000
 You should see my personal webpage rendered with styles applied. 

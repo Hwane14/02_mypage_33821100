@@ -6,10 +6,13 @@ const path = require("path");
 const port = 8000;
 
 http.createServer(function (req, res) {
+    // Builds file path based on request URL
     let filePath = path.join(__dirname, "public", req.url === "/" ? "myPage.html" : req.url);
+    // Extracts file extension e.g. .html, .js, .css
     let extname = path.extname(filePath);
     let contentType = "text/html";
 
+    // Sets value of contentType based on file extension
     switch (extname) {
         case ".css":
             contentType = "text/css";
